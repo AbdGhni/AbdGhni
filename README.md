@@ -4,7 +4,7 @@ Data & AI engineering student at ECE Paris and apprentice Data & AI Engineer at 
 
 ## Trust and evaluation of medical AI
 
-- [pathology-foundation-model-probe](https://github.com/AbdGhni/pathology-foundation-model-probe): frozen Phikon (Owkin) vs ImageNet features on colorectal histology. With 45 labelled patches, Phikon (90.1% balanced accuracy) matches ImageNet features trained on 2,700 (88.9%).
+- [pathology-foundation-model-probe](https://github.com/AbdGhni/pathology-foundation-model-probe): frozen Phikon (Owkin) and H-optimus-0 (Bioptimus) vs ImageNet features on colorectal histology. With 45 labelled patches, Phikon (90.1% balanced accuracy) matches ImageNet features trained on 2,700 (88.9%). Bioptimus's H-optimus-0, added under the same protocol, is below Phikon at 45 labels (88.7%) but ahead from 225 (94.8% vs 93.5% at 2,700), mostly on cancer-associated stroma.
 - [medical-ai-reliability](https://github.com/AbdGhni/medical-ai-reliability): calibration and conformal prediction on MedMNIST. A "90% coverage" guarantee falls to 76% under a validation/test shift, and covers melanoma only 79% of the time while the average looks fine.
 - [polyp-segmentation-kvasir](https://github.com/AbdGhni/polyp-segmentation-kvasir): U-Net polyp segmentation, Dice 0.88 on Kvasir-SEG and 0.80 on another dataset (CVC-ClinicDB). Uncertain images often fail, but the worst failures are small polyps missed with confidence, which the uncertainty score does not flag.
 - [readmission-fairness-audit](https://github.com/AbdGhni/readmission-fairness-audit): who a 30-day readmission model fails. The clear gap is age (AUROC 0.61 for patients 80+ vs 0.71 for 40-59), and group-specific thresholds made fairness worse.
